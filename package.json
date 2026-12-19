@@ -1,0 +1,26 @@
+{
+  "name": "@krtuworks/ogg-audio",
+  "version": "1.0.0",
+  "description": "Checks that a file is an Ogg stream that really holds audio (Opus or Vorbis).",
+  "license": "MIT",
+  "author": "Krtuworks LLC",
+  "main": "index.cjs",
+  "types": "index.d.cts",
+  "files": [
+    "index.cjs",
+    "index.d.cts",
+    "fixtures.cjs",
+    "fixtures.d.cts"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krtuworks/ogg-audio.git"
+  },
+  "keywords": []
+}
